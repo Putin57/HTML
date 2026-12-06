@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Job Application Form</title>
+</head>
+<body>
+
+  <h1 align="center"><u>Application Form</u></h1>
+  <p align="center">Please fill in the details below to apply.</p>
+  <hr>
+
+  <form action="#" method="post">
+
+    <fieldset>
+      <legend><b>Personal Information</b></legend>
+
+      <p>
+        <label for="fname">Full Name:</label><br>
+        <input type="text" id="fname" name="fname" placeholder="Your full name" size="40" required>
+      </p>
+
+      <p>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="you@example.com" size="40" required>
+      </p>
+
+      <p>
+        <label for="phone">Phone:</label><br>
+        <input type="tel" id="phone" name="phone" placeholder="01XXXXXXXXX" size="40" required>
+      </p>
+
+      <p>
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" id="dob" name="dob">
+      </p>
+
+      <p>
+        Gender:<br>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other">Other</label>
+      </p>
+
+      <p>
+        <label for="address">Address:</label><br>
+        <textarea id="address" name="address" rows="3" cols="40"></textarea>
+      </p>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend><b>Job Details</b></legend>
+
+      <p>
+        <label for="position">Position Applied For:</label><br>
+        <select id="position" name="position">
+          <option value="">-- Select a position --</option>
+          <option>Web Developer</option>
+          <option>Graphic Designer</option>
+          <option>Content Writer</option>
+          <option>Marketing Executive</option>
+        </select>
+      </p>
+
+      <p>
+        <label for="exp">Experience (years):</label><br>
+        <input type="number" id="exp" name="exp" min="0" max="40">
+      </p>
+
+      <p>
+        Skills:<br>
+        <input type="checkbox" id="html" name="skills" value="html">
+        <label for="html">HTML</label>
+        <input type="checkbox" id="css" name="skills" value="css">
+        <label for="css">CSS</label>
+        <input type="checkbox" id="js" name="skills" value="js">
+        <label for="js">JavaScript</label>
+        <input type="checkbox" id="comm" name="skills" value="communication">
+        <label for="comm">Communication</label>
+      </p>
+
+      <p>
+        <label for="salary">Expected Salary:</label><br>
+        <input type="number" id="salary" name="salary" min="0" placeholder="e.g. 30000">
+      </p>
+
+      <p>
+        <label for="joindate">Available From:</label><br>
+        <input type="date" id="joindate" name="joindate">
+      </p>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend><b>Documents &amp; Message</b></legend>
+
+      <p>
+        <label for="resume">Upload Resume (PDF):</label><br>
+        <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx">
+      </p>
+
+      <p>
+        <label for="cover">Cover Letter:</label><br>
+        <textarea id="cover" name="cover" rows="5" cols="40" placeholder="Why should we hire you?"></textarea>
+      </p>
+
+      <p>
+        <input type="checkbox" id="agree" name="agree" required>
+        <label for="agree">I confirm that the information above is correct.</label>
+      </p>
+    </fieldset>
+
+    <p align="center">
+      <button type="submit">Submit Application</button>
+      <button type="reset">Reset</button>
+    </p>
+
+  </form>
+
+</body>
+</html>
